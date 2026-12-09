@@ -48,6 +48,6 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @hann1holic
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Đối chiếu U02 và U06 với Điều 6 và Phụ lục III, viết lập luận hai phía và câu hỏi cho Pháp chế. Dùng danh mục Ngày 7 để xếp loại đủ 11 hệ thống AI và tính số hệ thống rủi ro cao theo từng luật.
+- Điều học được: Cần kiểm tra mục đích sử dụng và tác động lên quyết định trước khi xét ngoại lệ. Với hệ thống thuộc Phụ lục III, việc lập hồ sơ cá nhân loại trừ ngoại lệ Điều 6(3).
 
