@@ -1,14 +1,19 @@
 # Lab 8: ghi chép của nhóm
 
-**Nhóm:** …   **Thành viên có mặt:** …
+**Nhóm:** ZEPHYRUS   **Thành viên có mặt:** @aialphaproduct, @thanhnt-da, @dungtran16042003-afk, @hann1holic
 
 ## Ba câu hỏi
-1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó? …
-2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào? …
-3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao? …
+1. Hệ thống nào hai luật xếp khác nhau nhiều nhất? Vì sao hai luật khác nhau ở chỗ đó?
+   **U01 DriverFast**: EU xếp `CAO` (Phụ lục III điểm 4(a): tuyển dụng, sàng lọc, đánh giá ứng viên), Việt Nam xếp `THAP` vì tuyển dụng không có trong danh mục QĐ 33/2026. Cùng một mô hình, dùng ở cả hai thị trường, mà một bên đòi đủ nghĩa vụ Điều 9–17, 26, 43, 49 còn một bên chỉ còn tự phân loại (Điều 10 Luật 134/2025). U02 SafeScore lệch cùng kiểu (Phụ lục III điểm 4(b) so với `THAP`). Lý do: EU xếp rủi ro cao **theo mục đích sử dụng**, dùng các nhóm rộng như việc làm và quản lý người lao động; Việt Nam chỉ xếp rủi ro cao cho hệ thống **có tên trong danh mục đóng** của Thủ tướng (Điều 9 Luật 134/2025), và danh mục hiện hành không có tuyển dụng, quản lý lao động. Với ứng viên ở Việt Nam, bảo vệ chủ yếu đến từ luật khác: Luật 91/2025 Điều 30 và Bộ luật Lao động 2019 khoản 8 Điều 3. (U05 MoodCam lệch về số bậc nhiều hơn, EU `CAM` so với VN `THAP`, nhưng chỉ dùng ở EU nên không phải hai luật cùng áp cho một hệ thống.)
+2. CaseCo đóng vai gì với FaceCheck và Robotaxi, và điều đó đổi nghĩa vụ của CaseCo thế nào?
+   Với cả hai, CaseCo là **bên triển khai** (`BEN_TRIEN_KHAI`): CaseCo mua và dùng hệ thống, không xây và không đưa ra thị trường dưới tên mình. Vì vậy nghĩa vụ xây dựng hệ thống thuộc về nhà cung cấp, còn CaseCo chịu nghĩa vụ khi dùng. **U04 FaceCheck** (VN và EU): FaceCheck Pte. Ltd. lo hồ sơ kỹ thuật, đánh giá sự phù hợp; ở EU CaseCo phải dùng theo hướng dẫn của nhà cung cấp, giao người có thẩm quyền giám sát, lưu nhật ký ít nhất 6 tháng và báo trước cho tài xế (Điều 26(1), (2), (6), (7): `EU-D-USE;EU-D-HO;EU-D-LOG;EU-D-WORK` trong ma trận); ở VN mức `THAP` nên chủ yếu còn Luật 91/2025 về dữ liệu sinh trắc. **U09 Robotaxi** (chỉ VN, EU `NGOAI_PHAM_VI`): mức `CAO` theo QĐ 33/2026 (lái tự động mức cao). Hãng xe nước ngoài chịu đánh giá sự phù hợp (Điều 13), hồ sơ kỹ thuật và phải có đầu mối hay đại diện tại Việt Nam (`VN-DD`); CaseCo phải bảo đảm con người giám sát, can thiệp được (`VN-HO`), giải trình với cơ quan nhà nước (`VN-GT`) và xử lý, báo cáo sự cố (`VN-SC`). Vai bên triển khai **không** làm CaseCo nhẹ trách nhiệm: nếu robotaxi gây thiệt hại, bên triển khai bồi thường trước rồi mới đòi nhà cung cấp hoàn trả. Nếu CaseCo sửa đổi hay đổi mục đích hệ thống làm phát sinh rủi ro mới, CaseCo phải cùng nhà cung cấp phân loại lại (Điều 10).
+3. Nếu chỉ được làm một nghĩa vụ trước 2/12/2027 cho DriverFast, nhóm chọn nghĩa vụ nào, vì sao?
+   **Quản trị dữ liệu, Điều 10 EU AI Act (`EU-DG`)**: kiểm dữ liệu huấn luyện, kiểm định có phù hợp, đại diện và đã xét thiên lệch chưa. DriverFast duyệt hay từ chối ứng viên, và rủi ro lớn nhất gọi tên ở Ngày 7 là phân biệt đối xử (theo giới tính, độ tuổi...; cũng bị cấm ở Việt Nam theo khoản 8 Điều 3 Bộ luật Lao động 2019). Nếu dữ liệu thiên lệch thì mọi việc khác (quản lý rủi ro, hồ sơ kỹ thuật, đánh giá sự phù hợp) đều dựng trên một mô hình sai, và sửa dữ liệu, huấn luyện lại là việc tốn thời gian nhất nên phải làm trước. Đổi lại, nhóm chấp nhận rằng không có `EU-CA` (Điều 43) thì vẫn chưa được bán DriverFast cho hãng taxi ở Berlin sau 2/12/2027; `EU-AR` (Điều 22) cũng bắt buộc nhưng là việc hành chính, làm nhanh được khi đã có hồ sơ.
 
 ## Câu hỏi nhóm mang sang Ngày 9
-- Ai trong CaseCo nên được quyền phê duyệt đưa một hệ thống rủi ro cao vào sử dụng? …
+- Ai trong CaseCo nên được quyền phê duyệt đưa một hệ thống rủi ro cao vào sử dụng?
+  Đề xuất của nhóm: **giám đốc nghiệp vụ sở hữu mục đích sử dụng** ký phê duyệt cuối (ví dụ Giám đốc Tuyển dụng với DriverFast, Giám đốc Vận hành tài xế với SafeScore, Giám đốc Vận hành dịch vụ với Robotaxi), nhưng chỉ sau khi **Pháp chế/Tuân thủ** ký hồ sơ phân loại (Điều 10 Luật 134/2025: nhà cung cấp tự phân loại trước khi đưa vào sử dụng) và đánh giá sự phù hợp đã xong (EU: Điều 43; VN: Điều 13). Không giao cho IT hay Data Engineering: họ là custodian, không chịu trách nhiệm về quyết định đối với tài xế, khách hàng. Lý do người phê duyệt phải là nghiệp vụ: với hệ thống rủi ro cao, bên triển khai bồi thường trước khi có thiệt hại, nên người hưởng lợi từ hệ thống phải chịu trách nhiệm về nó.
+  Câu hỏi mở cho Ngày 9: khi CaseCo chỉ là bên triển khai (U09 Robotaxi, phần mềm lái mua của hãng nước ngoài), CaseCo phê duyệt dựa trên hồ sơ nào của nhà cung cấp, và ai trong CaseCo được quyền dừng hệ thống khi có sự cố?
 
 ## Nguồn và giả định cho hai ca biên và bảng xếp loại
 
