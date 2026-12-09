@@ -11,10 +11,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub           | Họ và tên           | MSSV        | Phân công |
 | --: | -------------------- | ------------------- | ----------- | --------- |
-|   1 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 |  |
-|   2 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 |  |
-|   3 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 |  |
-|   4 | hann1holic           | Lê Huy Anh          | 2A202603786 |  |
+|   1 | aialphaproduct       | Lưu Thanh Mỹ        | 2A202603532 | Chu trình 1 (`bac-eu.csv`); Lab 8 Bước 1–2 (`vai_caseco`, `bac_eu`, `can_cu_eu`); Capstone: mục Ngày 8 của Charter (#2) |
+|   2 | thanhnt-da           | Nguyễn Trường Thành | 2A202603512 | Chu trình 2 (`so-sanh.csv`); Lab 8 Bước 3 (`muc_vn`, `can_cu_vn`), Bước 6 (`lab-8.md`, `labkit`, nộp bài) (#3) |
+|   3 | dungtran16042003-afk | Nguyễn Tấn Dũng     | 2A202603734 | Chu trình 3 (`nist.csv`); Lab 8 Bước 4 (nghĩa vụ, `quyet_dinh`, `dieu_kien`); mở rộng `su-co.csv` (tùy chọn) (#4) |
+|   4 | hann1holic           | Lê Huy Anh          | 2A202603786 | Lab 8 Bước 5 (`tranh-luan.md`); Capstone: `xep-loai-rui-ro.csv` (#5) |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -22,16 +22,32 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | @aialphaproduct | @thanhnt-da | @dungtran16042003-afk |
+| Chu trình 2 · Luật AI Việt Nam | @thanhnt-da | @dungtran16042003-afk | @hann1holic |
+| Chu trình 3 · NIST AI RMF | @dungtran16042003-afk | @hann1holic | @aialphaproduct |
+| Lab 8 | @hann1holic | @aialphaproduct | @thanhnt-da |
 
 ## INDIVIDUAL
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @aialphaproduct
 
 - Việc đã làm:
 - Điều học được:
+
+### @thanhnt-da
+
+- Việc đã làm:
+- Điều học được:
+
+### @dungtran16042003-afk
+
+- Việc đã làm:
+- Điều học được:
+
+### @hann1holic
+
+- Việc đã làm:
+- Điều học được:
+
