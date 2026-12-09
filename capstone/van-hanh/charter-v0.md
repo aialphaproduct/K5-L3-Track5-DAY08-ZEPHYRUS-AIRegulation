@@ -1,4 +1,4 @@
-# Charter quản trị dữ liệu CaseCo · v0 · Nhóm …
+# Charter quản trị dữ liệu CaseCo · v0 · Nhóm ZEPHYRUS
 
 > Charter này lớn dần qua 13 ngày. Chép các mục đã điền ở Ngày 2–7 từ fork Ngày 7. Ngày 8 điền mục "Tuân thủ pháp luật về AI". Các mục khác để nguyên dòng "Điền ở Ngày …".
 

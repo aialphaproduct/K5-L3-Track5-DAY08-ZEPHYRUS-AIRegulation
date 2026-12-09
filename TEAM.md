@@ -38,7 +38,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @thanhnt-da
 
-- Việc đã làm: Lập kế hoạch và phân công Lab 8 qua issue #1–#5; làm Chu trình 2 (`ngay-08/so-sanh.csv`, S1–S3 theo hai luật kèm mã nghĩa vụ, `kiem_so_sanh.py` sạch), Lab 8 Bước 3 (`muc_vn`, `can_cu_vn` cho U01–U10), viết câu 1 và câu hỏi mang sang Ngày 9 trong `ngay-08/lab-8.md`.
+- Việc đã làm: Lập kế hoạch và phân công Lab 8 qua issue #1–#5; làm Chu trình 2 (`ngay-08/so-sanh.csv`, S1–S3 theo hai luật kèm mã nghĩa vụ, `kiem_so_sanh.py` sạch), Lab 8 Bước 3 (`muc_vn`, `can_cu_vn` cho U01–U10), viết cả ba câu và câu hỏi mang sang Ngày 9 trong `ngay-08/lab-8.md`; rà ma trận (sửa `vai_caseco` của U02, U05, U06, U07 thành `CA_HAI`, hạ U04 FaceCheck xuống `TOI_THIEU` vì xác minh 1:1); điền mục "Tuân thủ pháp luật về AI" của Charter; chạy `labkit` và `labkit --capstone` tới Sẵn sàng nộp.
 - Điều học được: Hai luật xếp rủi ro cao theo hai cách khác nhau: EU xếp theo mục đích sử dụng (Phụ lục III), còn Việt Nam chỉ xếp cao khi hệ thống có tên trong danh mục QĐ 33/2026. Vì vậy cùng một DriverFast là rủi ro cao ở EU (Phụ lục III điểm 4(a)) nhưng chỉ rủi ro thấp ở Việt Nam, và ở Việt Nam ứng viên được bảo vệ chủ yếu bằng Luật 91/2025 và Bộ luật Lao động.
 
 ### @dungtran16042003-afk
