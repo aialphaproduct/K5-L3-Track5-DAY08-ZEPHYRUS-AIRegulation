@@ -33,8 +33,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @aialphaproduct
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Điền `bac-eu.csv` (E1–E6, 2 CAM + 2 CAO + 1 MINH_BACH + 1 TOI_THIEU, có căn cứ Điều 5/Phụ lục III/Điều 50); điền `ma-tran.csv` cột `vai_caseco` và `bac_eu`/`can_cu_eu` cho cả 10 hệ thống U01–U10; `kiem_bac_eu.py` và `kiem_ma_tran.py` đều pass không còn ✗ hay !.
+- Điều học được: EU AI Act phân biệt rõ nhà cung cấp và bên triển khai — CaseCo có thể vừa là `CA_HAI` cùng lúc (DriverFast: vừa xây vừa dùng); hệ thống chỉ hoạt động ở VN thì xếp `NGOAI_PHAM_VI` dù CaseCo đặt ở VN; suy luận cảm xúc (MoodCam) bị CẤM theo Điều 5(1)(f) dù chỉ thí điểm — không có ngoại lệ nào cho trường hợp này.
 
 ### @thanhnt-da
 
