@@ -43,8 +43,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @dungtran16042003-afk
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Điền `nist.csv` (N1–N8: 2 GOVERN, 2 MAP, 2 MEASURE, 2 MANAGE, mỗi dòng một câu lý do); rà cột Bước 4 của `ma-tran.csv` theo vai (bỏ `VN-PL` của nhà cung cấp khỏi các thẻ bên triển khai U04, U09, U10; thêm nghĩa vụ bên triển khai cho U02, U06; viết lại điều kiện U04, U05, U06, U10); đề xuất đổi vai U02, U05, U06, U07 sang `CA_HAI`; điền mở rộng `su-co.csv` K1–K4 theo Điều 73 EU AI Act và Điều 19 NĐ 142/2026. `kiem_nist.py`, `kiem_ma_tran.py`, `kiem_su_co.py` không còn ✗.
+- Điều học được: Nghĩa vụ phải khớp với vai chứ không chỉ khớp bậc: `VN-PL` là việc của nhà cung cấp nên không gán cho bên triển khai, và một hệ thống CaseCo vừa xây vừa dùng là `CA_HAI`. Xếp NIST phải chọn trọng tâm của hoạt động (lập danh mục vừa hỗ trợ GOVERN vừa là bước MAP). Báo sự cố ở EU có ba hạn khác nhau (15, 10, 2 ngày) tùy loại sự cố, còn sự cố chỉ ở Việt Nam theo hạn riêng (72 giờ hoặc 05 ngày làm việc), và số liệu pháp luật phải kiểm lại với văn bản gốc.
 
 ### @hann1holic
 
